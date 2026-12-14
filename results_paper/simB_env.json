@@ -1,0 +1,12 @@
+{
+  "jobs": 9259,
+  "total_chunks": 713705,
+  "heavy_share": 0.875898305322227,
+  "offered_load": 0.7434427083333334,
+  "W": 32,
+  "T": 30000,
+  "heavy": 3,
+  "light": 37,
+  "cap": 8,
+  "seed": 7
+}

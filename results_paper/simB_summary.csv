@@ -1,0 +1,5 @@
+policy,light_slowdown_p50_mean,light_slowdown_p50_std,light_slowdown_p95_mean,light_slowdown_p95_std,light_slowdown_p99_mean,light_slowdown_p99_std,heavy_mean_completion_mean,heavy_mean_completion_std,utilization_mean,utilization_std,jain_median_mean,jain_median_std
+FIFO,175.2,76.244,1046.7,472.954,1292.454,541.453,513.68,137.438,0.726,0.056,0.037,0.002
+WFQ,1.0,0.0,2.7,0.447,3.667,0.471,640.349,162.873,0.726,0.056,1.0,0.0
+WFQ+CAP,1.0,0.0,3.7,0.274,4.0,0.0,2647.706,742.755,0.634,0.036,1.0,0.0
+WFQ+CAP-WC,1.0,0.0,2.7,0.447,3.645,0.492,640.349,162.873,0.726,0.056,1.0,0.0
